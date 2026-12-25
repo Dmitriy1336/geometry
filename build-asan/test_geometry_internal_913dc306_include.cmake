@@ -1,0 +1,5 @@
+if(EXISTS "/Users/dmitrykaraulov/geometry/build-asan/test_geometry_internal_913dc306_tests.cmake")
+  include("/Users/dmitrykaraulov/geometry/build-asan/test_geometry_internal_913dc306_tests.cmake")
+else()
+  add_test(test_geometry_internal_NOT_BUILT test_geometry_internal_NOT_BUILT)
+endif()

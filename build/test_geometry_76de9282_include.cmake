@@ -1,0 +1,5 @@
+if(EXISTS "/Users/dmitrykaraulov/geometry/build/test_geometry_76de9282_tests.cmake")
+  include("/Users/dmitrykaraulov/geometry/build/test_geometry_76de9282_tests.cmake")
+else()
+  add_test(test_geometry_NOT_BUILT test_geometry_NOT_BUILT)
+endif()

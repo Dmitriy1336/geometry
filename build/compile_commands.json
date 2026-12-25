@@ -1,0 +1,116 @@
+[
+{
+  "directory": "/Users/dmitrykaraulov/geometry/build",
+  "command": "/usr/bin/clang++  -I/Users/dmitrykaraulov/geometry -O3 -DNDEBUG -std=gnu++23 -arch arm64 -o CMakeFiles/geometry_impl.dir/src/circle.cpp.o -c /Users/dmitrykaraulov/geometry/src/circle.cpp",
+  "file": "/Users/dmitrykaraulov/geometry/src/circle.cpp",
+  "output": "CMakeFiles/geometry_impl.dir/src/circle.cpp.o"
+},
+{
+  "directory": "/Users/dmitrykaraulov/geometry/build",
+  "command": "/usr/bin/clang++  -I/Users/dmitrykaraulov/geometry -O3 -DNDEBUG -std=gnu++23 -arch arm64 -o CMakeFiles/geometry_impl.dir/src/ellipse.cpp.o -c /Users/dmitrykaraulov/geometry/src/ellipse.cpp",
+  "file": "/Users/dmitrykaraulov/geometry/src/ellipse.cpp",
+  "output": "CMakeFiles/geometry_impl.dir/src/ellipse.cpp.o"
+},
+{
+  "directory": "/Users/dmitrykaraulov/geometry/build",
+  "command": "/usr/bin/clang++  -I/Users/dmitrykaraulov/geometry -O3 -DNDEBUG -std=gnu++23 -arch arm64 -o CMakeFiles/geometry_impl.dir/src/line.cpp.o -c /Users/dmitrykaraulov/geometry/src/line.cpp",
+  "file": "/Users/dmitrykaraulov/geometry/src/line.cpp",
+  "output": "CMakeFiles/geometry_impl.dir/src/line.cpp.o"
+},
+{
+  "directory": "/Users/dmitrykaraulov/geometry/build",
+  "command": "/usr/bin/clang++  -I/Users/dmitrykaraulov/geometry -O3 -DNDEBUG -std=gnu++23 -arch arm64 -o CMakeFiles/geometry_impl.dir/src/point.cpp.o -c /Users/dmitrykaraulov/geometry/src/point.cpp",
+  "file": "/Users/dmitrykaraulov/geometry/src/point.cpp",
+  "output": "CMakeFiles/geometry_impl.dir/src/point.cpp.o"
+},
+{
+  "directory": "/Users/dmitrykaraulov/geometry/build",
+  "command": "/usr/bin/clang++  -I/Users/dmitrykaraulov/geometry -O3 -DNDEBUG -std=gnu++23 -arch arm64 -o CMakeFiles/geometry_impl.dir/src/polygon.cpp.o -c /Users/dmitrykaraulov/geometry/src/polygon.cpp",
+  "file": "/Users/dmitrykaraulov/geometry/src/polygon.cpp",
+  "output": "CMakeFiles/geometry_impl.dir/src/polygon.cpp.o"
+},
+{
+  "directory": "/Users/dmitrykaraulov/geometry/build",
+  "command": "/usr/bin/clang++  -I/Users/dmitrykaraulov/geometry -O3 -DNDEBUG -std=gnu++23 -arch arm64 -o CMakeFiles/geometry_impl.dir/src/rectangle.cpp.o -c /Users/dmitrykaraulov/geometry/src/rectangle.cpp",
+  "file": "/Users/dmitrykaraulov/geometry/src/rectangle.cpp",
+  "output": "CMakeFiles/geometry_impl.dir/src/rectangle.cpp.o"
+},
+{
+  "directory": "/Users/dmitrykaraulov/geometry/build",
+  "command": "/usr/bin/clang++  -I/Users/dmitrykaraulov/geometry -O3 -DNDEBUG -std=gnu++23 -arch arm64 -o CMakeFiles/geometry_impl.dir/src/shape.cpp.o -c /Users/dmitrykaraulov/geometry/src/shape.cpp",
+  "file": "/Users/dmitrykaraulov/geometry/src/shape.cpp",
+  "output": "CMakeFiles/geometry_impl.dir/src/shape.cpp.o"
+},
+{
+  "directory": "/Users/dmitrykaraulov/geometry/build",
+  "command": "/usr/bin/clang++  -I/Users/dmitrykaraulov/geometry -O3 -DNDEBUG -std=gnu++23 -arch arm64 -o CMakeFiles/geometry_impl.dir/src/square.cpp.o -c /Users/dmitrykaraulov/geometry/src/square.cpp",
+  "file": "/Users/dmitrykaraulov/geometry/src/square.cpp",
+  "output": "CMakeFiles/geometry_impl.dir/src/square.cpp.o"
+},
+{
+  "directory": "/Users/dmitrykaraulov/geometry/build",
+  "command": "/usr/bin/clang++  -I/Users/dmitrykaraulov/geometry -O3 -DNDEBUG -std=gnu++23 -arch arm64 -o CMakeFiles/geometry_impl.dir/src/triangle.cpp.o -c /Users/dmitrykaraulov/geometry/src/triangle.cpp",
+  "file": "/Users/dmitrykaraulov/geometry/src/triangle.cpp",
+  "output": "CMakeFiles/geometry_impl.dir/src/triangle.cpp.o"
+},
+{
+  "directory": "/Users/dmitrykaraulov/geometry/build",
+  "command": "/usr/bin/clang++  -I/Users/dmitrykaraulov/geometry -O3 -DNDEBUG -std=gnu++23 -arch arm64 -o CMakeFiles/geometry_impl.dir/src/vector.cpp.o -c /Users/dmitrykaraulov/geometry/src/vector.cpp",
+  "file": "/Users/dmitrykaraulov/geometry/src/vector.cpp",
+  "output": "CMakeFiles/geometry_impl.dir/src/vector.cpp.o"
+},
+{
+  "directory": "/Users/dmitrykaraulov/geometry/build",
+  "command": "/usr/bin/clang++  -I/Users/dmitrykaraulov/geometry -isystem /Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googletest/include -isystem /Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googletest -O3 -DNDEBUG -std=gnu++23 -arch arm64 -o CMakeFiles/test_geometry.dir/tests/public_test.cpp.o -c /Users/dmitrykaraulov/geometry/tests/public_test.cpp",
+  "file": "/Users/dmitrykaraulov/geometry/tests/public_test.cpp",
+  "output": "CMakeFiles/test_geometry.dir/tests/public_test.cpp.o"
+},
+{
+  "directory": "/Users/dmitrykaraulov/geometry/build",
+  "command": "/usr/bin/clang++ -DGEOMETRY_ALGO_TESTS_DIR=\\\"/Users/dmitrykaraulov/geometry/tests/internal/algo_test\\\" -I/Users/dmitrykaraulov/geometry -isystem /Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googletest/include -isystem /Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googletest -O3 -DNDEBUG -std=gnu++23 -arch arm64 -include /Users/dmitrykaraulov/geometry/cmake/ellint_test_compat.hpp -o CMakeFiles/test_geometry_internal.dir/tests/internal/test.cpp.o -c /Users/dmitrykaraulov/geometry/tests/internal/test.cpp",
+  "file": "/Users/dmitrykaraulov/geometry/tests/internal/test.cpp",
+  "output": "CMakeFiles/test_geometry_internal.dir/tests/internal/test.cpp.o"
+},
+{
+  "directory": "/Users/dmitrykaraulov/geometry/build",
+  "command": "/usr/bin/clang++  -I/Users/dmitrykaraulov/geometry -isystem /Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googletest/include -isystem /Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googletest -O3 -DNDEBUG -std=gnu++23 -arch arm64 -o CMakeFiles/test_geometry_fuzzing.dir/tests/internal/fuzzing/test.cpp.o -c /Users/dmitrykaraulov/geometry/tests/internal/fuzzing/test.cpp",
+  "file": "/Users/dmitrykaraulov/geometry/tests/internal/fuzzing/test.cpp",
+  "output": "CMakeFiles/test_geometry_fuzzing.dir/tests/internal/fuzzing/test.cpp.o"
+},
+{
+  "directory": "/Users/dmitrykaraulov/geometry/build",
+  "command": "/usr/bin/clang++  -I/Users/dmitrykaraulov/geometry -isystem /Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googletest/include -isystem /Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googletest -O3 -DNDEBUG -std=gnu++23 -arch arm64 -o CMakeFiles/test_geometry_funny.dir/tests/internal/funny/test.cpp.o -c /Users/dmitrykaraulov/geometry/tests/internal/funny/test.cpp",
+  "file": "/Users/dmitrykaraulov/geometry/tests/internal/funny/test.cpp",
+  "output": "CMakeFiles/test_geometry_funny.dir/tests/internal/funny/test.cpp.o"
+},
+{
+  "directory": "/Users/dmitrykaraulov/geometry/build",
+  "command": "/usr/bin/clang++  -I/Users/dmitrykaraulov/geometry -isystem /Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googletest/include -isystem /Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googletest -O3 -DNDEBUG -std=gnu++23 -arch arm64 -o CMakeFiles/test_geometry_playground.dir/tests/playground.cpp.o -c /Users/dmitrykaraulov/geometry/tests/playground.cpp",
+  "file": "/Users/dmitrykaraulov/geometry/tests/playground.cpp",
+  "output": "CMakeFiles/test_geometry_playground.dir/tests/playground.cpp.o"
+},
+{
+  "directory": "/Users/dmitrykaraulov/geometry/build/_deps/googletest-build/googlemock",
+  "command": "/usr/bin/clang++  -I/Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googlemock/include -I/Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googlemock -isystem /Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googletest/include -isystem /Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googletest -O3 -DNDEBUG -std=c++23 -arch arm64  -DGTEST_HAS_PTHREAD=1   -Wno-character-conversion -o CMakeFiles/gmock.dir/src/gmock-all.cc.o -c /Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "file": "/Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o"
+},
+{
+  "directory": "/Users/dmitrykaraulov/geometry/build/_deps/googletest-build/googlemock",
+  "command": "/usr/bin/clang++  -isystem /Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googlemock/include -isystem /Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googlemock -isystem /Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googletest/include -isystem /Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googletest -O3 -DNDEBUG -std=c++23 -arch arm64  -DGTEST_HAS_PTHREAD=1   -Wno-character-conversion -o CMakeFiles/gmock_main.dir/src/gmock_main.cc.o -c /Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "file": "/Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o"
+},
+{
+  "directory": "/Users/dmitrykaraulov/geometry/build/_deps/googletest-build/googletest",
+  "command": "/usr/bin/clang++  -I/Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googletest/include -I/Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googletest -O3 -DNDEBUG -std=c++23 -arch arm64  -DGTEST_HAS_PTHREAD=1   -Wno-character-conversion -o CMakeFiles/gtest.dir/src/gtest-all.cc.o -c /Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "file": "/Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o"
+},
+{
+  "directory": "/Users/dmitrykaraulov/geometry/build/_deps/googletest-build/googletest",
+  "command": "/usr/bin/clang++  -isystem /Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googletest/include -isystem /Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googletest -O3 -DNDEBUG -std=c++23 -arch arm64  -DGTEST_HAS_PTHREAD=1   -Wno-character-conversion -o CMakeFiles/gtest_main.dir/src/gtest_main.cc.o -c /Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "file": "/Users/dmitrykaraulov/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o"
+}
+]

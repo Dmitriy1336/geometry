@@ -1,0 +1,20 @@
+include("/opt/homebrew/share/cmake/Modules/GoogleTestAddTests.cmake")
+gtest_discover_tests_impl(
+  TEST_TARGET [==[test_geometry_fuzzing]==]
+  TEST_EXECUTABLE [==[/Users/dmitrykaraulov/geometry/build-asan/test_geometry_fuzzing]==]
+  TEST_EXECUTOR [==[]==]
+  TEST_WORKING_DIR [==[/Users/dmitrykaraulov/geometry/build-asan]==]
+  TEST_EXTRA_ARGS [==[]==]
+  TEST_PROPERTIES [==[TIMEOUT]==] [==[60]==] [==[ENVIRONMENT]==] [==[ASAN_OPTIONS=detect_leaks=1]==]
+  TEST_PREFIX [==[]==]
+  TEST_SUFFIX [==[]==]
+  TEST_FILTER [==[]==]
+  NO_PRETTY_TYPES [==[FALSE]==]
+  NO_PRETTY_VALUES [==[FALSE]==]
+  TEST_LIST [==[test_geometry_fuzzing_TESTS]==]
+  CTEST_FILE [==[/Users/dmitrykaraulov/geometry/build-asan/test_geometry_fuzzing_2c7aaf0b_tests.cmake]==]
+  TEST_DISCOVERY_TIMEOUT [==[5]==]
+  TEST_DISCOVERY_EXTRA_ARGS [==[]==]
+  TEST_XML_OUTPUT_DIR [==[]==]
+  TEST_JSON_OUTPUT_DIR [==[/Users/dmitrykaraulov/geometry/build-asan]==]
+)
